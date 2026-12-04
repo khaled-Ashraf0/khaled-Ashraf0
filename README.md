@@ -1,47 +1,53 @@
-
 # Hi, I'm Khaled Ashraf 👋
 
-### Cloud & DevOps Enthusiast | Microsoft Azure | Linux | Docker | Networking
+### Cloud & DevOps | Microsoft Azure | Linux | Docker | Networking
 
-I'm building hands-on experience in Cloud Computing and DevOps through practical labs, infrastructure projects, and technical documentation.
+I build and document hands-on labs focused on cloud infrastructure, system administration, containerization, and enterprise networking. My GitHub projects show the environments I have configured, the tools I have practiced, and the technical steps behind each implementation.
 
-## 🚀 Technical Skills
+---
 
-- **Cloud:** Microsoft Azure, Virtual Machines, VNets, NSGs, Azure Storage, Microsoft Entra ID
-- **DevOps:** Docker, Docker Compose, Container Networking
-- **Operating Systems:** Linux, Windows Server
-- **Scripting:** Bash, Python Fundamentals
-- **Networking:** VLANs, OSPF, HSRP, STP, Cisco Packet Tracer
+## 🧰 Technologies & Areas of Practice
 
-## 📌 Featured Projects
+| Area | Tools and technologies |
+|---|---|
+| **Cloud & Identity** | Microsoft Azure, Microsoft Entra ID, Active Directory, Azure Virtual Machines, VNets, NSGs, Azure Storage |
+| **Infrastructure & Security** | Azure Firewall, Azure Bastion, Application Gateway, Private Endpoints, Private DNS, Azure Files |
+| **Containers** | Docker, Docker Compose, bridge networks, containerized web applications |
+| **Systems & Scripting** | Linux, Windows Server, Bash, Python fundamentals |
+| **Networking** | Cisco Packet Tracer, VLANs, OSPF, HSRP, STP, inter-VLAN routing |
 
-### ☁️ Azure Administration
-Hands-on Azure projects covering Hybrid Identity, 2-Tier Infrastructure, Enterprise Networking, and Security.
+## 🚀 Featured Projects
 
-[AZ-104 Projects](https://github.com/khaled-Ashraf0/AZ-104)
+### ☁️ Microsoft Azure Administration
+A collection of Azure labs covering hybrid identity, a two-tier web/database environment, and enterprise networking and security.
 
-### 🐳 DevOps Labs
-Practical labs in Linux Administration, Bash Scripting, Docker, and Container Networking.
+**Focus areas:** Microsoft Entra Connect Sync, Cloud Sync, Azure VMs, VNet design, NSGs, Azure Files, Hub-and-Spoke, Firewall, Bastion, and Private Endpoints.
 
-[DevOps-Labs](https://github.com/khaled-Ashraf0/DevOps-Labs)
+[Explore AZ-104 / Azure Labs →](https://github.com/khaled-Ashraf0/AZ-104)
+
+### 🐳 Linux & DevOps Labs
+Practical exercises and case studies covering Linux administration, Bash scripting, Docker fundamentals, Docker Compose, and container networking.
+
+[Explore DevOps-Labs →](https://github.com/khaled-Ashraf0/DevOps-Labs)
 
 ### 🌐 Enterprise Network Simulation
-Multi-tier enterprise network simulation using Cisco Packet Tracer, featuring OSPF, HSRP, VLANs, and STP.
+A Cisco Packet Tracer project demonstrating a multi-tier enterprise network with VLAN segmentation, OSPF routing, HSRP gateway redundancy, and STP.
 
-[Enterprise-Network-Simulation](https://github.com/khaled-Ashraf0/Enterprise-Network-Simulation)
+[Explore Enterprise-Network-Simulation →](https://github.com/khaled-Ashraf0/Enterprise-Network-Simulation)
 
-## 🎯 Current Focus
+## 🎯 Current Learning Focus
 
-- Deepening my Microsoft Azure administration skills.
-- Practicing Docker and containerized applications.
-- Building automation and Infrastructure as Code projects.
-- Improving cloud infrastructure and network security skills.
+- Strengthening Microsoft Azure administration and identity skills.
+- Developing Infrastructure as Code skills.
+- Practicing CI/CD workflows and container deployment.
+- Improving Linux automation, cloud security, and troubleshooting.
 
-## 📫 Connect With Me
+## 📫 Connect
 
 - **LinkedIn:** [Khaled Ashraf](https://www.linkedin.com/in/khaled-ashraf0/)
 - **Portfolio:** [5aled.xyz](https://5aled.xyz)
 - **GitHub:** [@khaled-Ashraf0](https://github.com/khaled-Ashraf0)
 
 ---
-*Learning by building, documenting, and continuously improving.*
+
+*Learn by building. Document what you build. Keep improving.*
